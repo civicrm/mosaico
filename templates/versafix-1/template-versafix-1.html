@@ -339,16 +339,11 @@
   </style>
   <style type="text/css" data-inline="true">
     body { margin: 0; padding: 0; }
-
     .socialLinks { font-size: 6px; }
-    .socialLinks a {
-      display: inline-block;
-    }
-
+    .socialLinks a { display: inline-block; }
     .long-text p { margin: 1em 0px; }
     .long-text p:last-child { margin-bottom: 0px; }
     .long-text p:first-child { margin-top: 0px; }
-
     /* :not([data-emoji]) is like a noop to hide this rule in Gmail to workaround emojification bug in Gmail: it is not really used by Gmail and this is currently equivalent to img:not(a) */
     img:not([data-emoji]) { border: 0px; display: block; }
   </style>
@@ -357,35 +352,25 @@
     .ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div { line-height: 100%; }
     .yshortcuts a { border-bottom: none !important; }
     .vb-outer { min-width: 0 !important; }
-    .RMsgBdy, .ExternalClass {
-      width: 100%;
-      background-color: #3f3f3f;
-      -ko-background-color: @[_theme_.frameTheme.backgroundColor]
-    }
-
+    .RMsgBdy, .ExternalClass { width: 100%; background-color: #3f3f3f; -ko-background-color: @[_theme_.frameTheme.backgroundColor] }
     /* outlook/office365 add buttons outside not-linked images and safari have 2px margin */
     [o365] button { margin: 0 !important; }
-
     /* outlook */
     table { mso-table-rspace: 0pt; mso-table-lspace: 0pt; }
     #outlook a { padding: 0; }
     img { outline: none; text-decoration: none; border: none; -ms-interpolation-mode: bicubic; }
     a img { border: none; }
-
     @media screen and (max-width: 600px) {
       table.vb-row {
         width: 95% !important;
       }
-
       .mobile-hide { display: none !important; }
       .mobile-textcenter { text-align: center !important; }
-
       .mobile-full { 
         width: 100% !important;
         max-width: none !important;
       }
     }
-    
     /* samsung email workaround */
     @media screen and (max-width: 384px) {
       .mail-message-content { width: 414px !important; }
